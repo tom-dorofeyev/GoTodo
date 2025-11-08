@@ -12,6 +12,9 @@
 *.out
 coverage.html
 
+# Debugger binaries
+__debug_bin*
+
 # Build artifacts
 bin/
 dist/
