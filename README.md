@@ -6,7 +6,7 @@ A production-ready RESTful API built with Go, demonstrating clean architecture, 
 
 ```bash
 # Clone and run
-git clone <your-repo-url>
+git clone https://github.com/tom-dorofeyev/GoTodo.git
 cd GoTodo
 make run
 ```
