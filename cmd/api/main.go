@@ -12,15 +12,15 @@ import (
 	"go.mongodb.org/mongo-driver/mongo"
 	"go.mongodb.org/mongo-driver/mongo/options"
 
-	_ "github.com/yourusername/gotodo/docs"
-	"github.com/yourusername/gotodo/internal/todo"
+	_ "github.com/tom-dorofeyev/GoTodo/docs"
+	"github.com/tom-dorofeyev/GoTodo/internal/todo"
 )
 
 // @title GoTodo API
 // @version 1.0
 // @description A REST API for managing todos, demonstrating clean architecture and SOLID principles
 // @contact.name API Support
-// @contact.url https://github.com/yourusername/gotodo
+// @contact.url https://github.com/tom-dorofeyev/GoTodo
 // @license.name MIT
 // @license.url https://opensource.org/licenses/MIT
 // @host localhost:8080

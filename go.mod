@@ -1,4 +1,4 @@
-module github.com/yourusername/gotodo
+module github.com/tom-dorofeyev/GoTodo
 
 go 1.24.5
 

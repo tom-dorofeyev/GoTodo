@@ -5,7 +5,7 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/yourusername/gotodo/pkg/response"
+	"github.com/tom-dorofeyev/GoTodo/pkg/response"
 )
 
 type Controller struct {
